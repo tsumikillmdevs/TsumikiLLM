@@ -1,0 +1,14 @@
+{
+  "name": "tsumiki-cli",
+  "version": "1.0.0",
+  "description": "TsumikiLLM — Solana signal stack CLI",
+  "main": "dist/cli.js",
+  "bin": { "tsumiki": "dist/cli.js" },
+  "scripts": { "build": "tsc", "dev": "ts-node src/cli.ts" },
+  "dependencies": { "axios": "^1.6.0" },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  }
+}
